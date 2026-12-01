@@ -78,6 +78,13 @@
       "when": 1794866886002,
       "tag": "0010_student_parent_accounts",
       "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1796130499603,
+      "tag": "0011_remove_first_user_admin",
+      "breakpoints": true
     }
   ]
 }
