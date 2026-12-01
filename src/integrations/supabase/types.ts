@@ -129,6 +129,7 @@ export type Database = {
           period: number
           subject: string
           teacher: string
+          teacher_id: string | null
         }
         ComputedFields: never
         Insert: {
@@ -138,6 +139,7 @@ export type Database = {
           period: number
           subject: string
           teacher?: string
+          teacher_id?: string | null
         }
         Update: {
           class_id?: string
@@ -146,6 +148,7 @@ export type Database = {
           period?: number
           subject?: string
           teacher?: string
+          teacher_id?: string | null
         }
         Relationships: [
           {

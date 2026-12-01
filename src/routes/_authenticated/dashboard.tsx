@@ -16,6 +16,7 @@ import { StatCard } from "@/components/stat-card";
 import { StatusBadge } from "@/components/status-badge";
 import { fa, faNum, jalali, shiftDate, todayISO, type AttendanceStatus } from "@/lib/fa";
 import { useMe } from "@/lib/auth";
+import { TeacherNow } from "@/components/teacher-now";
 
 export const Route = createFileRoute("/_authenticated/dashboard")({
   head: () => ({
@@ -110,6 +111,7 @@ function Dashboard() {
           </Button>
         }
       />
+      {me && me.role === "teacher" && <TeacherNow userId={me.id} />}
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
         <StatCard label="کل دانش‌آموزان" value={faNum(totalStudents)} icon={Users} delay={0} />

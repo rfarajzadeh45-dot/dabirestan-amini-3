@@ -79,3 +79,10 @@ export function periodStatus(seconds: number) {
     progress: current ? (seconds - current.start) / (current.end - current.start) : 0,
   };
 }
+
+/** Timetable period number (1–4) of the class period running at `seconds`, or null during breaks/outside school. */
+export function currentPeriodNumber(seconds: number): number | null {
+  const classes = SCHOOL_PERIODS.filter((p) => p.kind === "class");
+  const i = classes.findIndex((p) => seconds >= p.start && seconds < p.end);
+  return i >= 0 ? i + 1 : null;
+}
