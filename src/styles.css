@@ -106,62 +106,62 @@
 
 :root {
   --radius: 0.85rem;
-  --background: oklch(0.985 0.006 250);
-  --foreground: oklch(0.22 0.05 262);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.22 0.05 262);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.22 0.05 262);
-  --primary: oklch(0.3 0.09 262);
-  --primary-foreground: oklch(0.99 0.004 250);
-  --primary-soft: oklch(0.94 0.03 255);
-  --secondary: oklch(0.955 0.018 252);
-  --secondary-foreground: oklch(0.3 0.09 262);
-  --muted: oklch(0.965 0.01 252);
-  --muted-foreground: oklch(0.52 0.03 258);
-  --accent: oklch(0.93 0.035 250);
-  --accent-foreground: oklch(0.3 0.09 262);
-  --destructive: oklch(0.6 0.2 25);
-  --destructive-foreground: oklch(0.99 0 0);
-  --destructive-soft: oklch(0.95 0.035 25);
-  --success: oklch(0.62 0.14 155);
-  --success-foreground: oklch(0.99 0 0);
-  --success-soft: oklch(0.95 0.04 155);
-  --warning: oklch(0.74 0.15 70);
-  --warning-foreground: oklch(0.25 0.05 60);
-  --warning-soft: oklch(0.96 0.05 80);
-  --border: oklch(0.915 0.015 252);
-  --input: oklch(0.9 0.018 252);
-  --ring: oklch(0.55 0.12 258);
-  --chart-1: oklch(0.42 0.13 262);
-  --chart-2: oklch(0.65 0.12 240);
-  --chart-3: oklch(0.62 0.14 155);
-  --chart-4: oklch(0.74 0.15 70);
-  --chart-5: oklch(0.6 0.2 25);
-  --subject-1: oklch(0.5 0.17 262);
-  --subject-2: oklch(0.62 0.17 25);
-  --subject-3: oklch(0.6 0.15 155);
-  --subject-4: oklch(0.72 0.16 70);
-  --subject-5: oklch(0.55 0.2 310);
-  --subject-6: oklch(0.65 0.12 200);
-  --subject-7: oklch(0.58 0.16 350);
-  --subject-8: oklch(0.55 0.13 120);
-  --subject-9: oklch(0.68 0.14 45);
-  --subject-10: oklch(0.45 0.1 230);
-  --subject-11: oklch(0.6 0.18 285);
-  --subject-12: oklch(0.5 0.1 90);
-  --sidebar: oklch(0.24 0.075 263);
-  --sidebar-foreground: oklch(0.9 0.02 250);
-  --sidebar-primary: oklch(0.72 0.11 245);
-  --sidebar-primary-foreground: oklch(0.2 0.06 262);
-  --sidebar-accent: oklch(0.31 0.08 262);
-  --sidebar-accent-foreground: oklch(0.99 0 0);
-  --sidebar-border: oklch(0.32 0.06 262);
-  --sidebar-ring: oklch(0.72 0.11 245);
+  --background: #f7fafe;
+  --foreground: #0d1a32;
+  --card: #ffffff;
+  --card-foreground: #0d1a32;
+  --popover: #ffffff;
+  --popover-foreground: #0d1a32;
+  --primary: #132b5a;
+  --primary-foreground: #fafcfe;
+  --primary-soft: #deedff;
+  --secondary: #e8f1fc;
+  --secondary-foreground: #132b5a;
+  --muted: #eff4fa;
+  --muted-foreground: #5e6a7b;
+  --accent: #d7eaff;
+  --accent-foreground: #132b5a;
+  --destructive: #de3b3d;
+  --destructive-foreground: #fcfcfc;
+  --destructive-soft: #ffe6e3;
+  --success: #269e5f;
+  --success-foreground: #fcfcfc;
+  --success-soft: #daf7e3;
+  --warning: #e69825;
+  --warning-foreground: #331b06;
+  --warning-soft: #ffefcd;
+  --border: #dce4ed;
+  --input: #d6dfea;
+  --ring: #4371b7;
+  --chart-1: #234993;
+  --chart-2: #3d98d1;
+  --chart-3: #269e5f;
+  --chart-4: #e69825;
+  --chart-5: #de3b3d;
+  --subject-1: #285cc2;
+  --subject-2: #da534f;
+  --subject-3: #009956;
+  --subject-4: #e38f00;
+  --subject-5: #9543c6;
+  --subject-6: #00a4ac;
+  --subject-7: #bc4b87;
+  --subject-8: #687c02;
+  --subject-9: #de7949;
+  --subject-10: #005e82;
+  --subject-11: #796ae5;
+  --subject-12: #796006;
+  --sidebar: #0b1d42;
+  --sidebar-foreground: #d4dfeb;
+  --sidebar-primary: #66abe5;
+  --sidebar-primary-foreground: #061431;
+  --sidebar-accent: #192f58;
+  --sidebar-accent-foreground: #fcfcfc;
+  --sidebar-border: #223251;
+  --sidebar-ring: #66abe5;
 
-  --gradient-hero: linear-gradient(135deg, oklch(0.3 0.09 262), oklch(0.42 0.12 255));
-  --shadow-card: 0 1px 2px oklch(0.3 0.09 262 / 0.04), 0 8px 24px -12px oklch(0.3 0.09 262 / 0.12);
-  --shadow-lift: 0 14px 34px -14px oklch(0.3 0.09 262 / 0.28);
+  --gradient-hero: linear-gradient(135deg, #132b5a, #154d8c);
+  --shadow-card: 0 1px 2px rgb(19 43 90 / 0.04), 0 8px 24px -12px rgb(19 43 90 / 0.12);
+  --shadow-lift: 0 14px 34px -14px rgb(19 43 90 / 0.28);
 }
 
 @layer base {
@@ -221,8 +221,8 @@
   to { opacity: 1; transform: scale(1); }
 }
 @keyframes pulse-soft {
-  0%, 100% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--destructive) 35%, transparent); }
-  50% { box-shadow: 0 0 0 6px color-mix(in oklab, var(--destructive) 0%, transparent); }
+  0%, 100% { box-shadow: 0 0 0 0 rgb(223 62 63 / 0.35); }
+  50% { box-shadow: 0 0 0 6px rgb(223 62 63 / 0); }
 }
 
 @media (prefers-reduced-motion: reduce) {
